@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>API Libros - Parcial Aplicaciones Híbridas</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="container">
+  <header>
+    <h1>API – Libros & Autores</h1>
+    <div class="subtitle">Parcial 1 · Aplicaciones Híbridas</div>
+  </header>
+
+  <section class="panel">
+    <h2>Base URL</h2>
+    <p><code>http://localhost:3000</code></p>
+  </section>
+
+  <section class="panel">
+    <h2>Endpoints</h2>
+    <div class="grid">
+      <div class="card">
+        <span class="badge get">GET</span> 
+        <a href="http://localhost:3000/api/books" target="_blank">/api/books</a>
+        <div>Listar libros (filtros: <code>genre</code>, <code>year</code>, <code>title</code>, <code>authorName</code>).</div>
+      </div>
+      <div class="card">
+        <span class="badge get">GET</span> 
+        <a href="http://localhost:3000/api/books/ID_AQUI" target="_blank">/api/books/:id</a>
+        <div>Obtener un libro por ID.</div>
+      </div>
+      <div class="card">
+        <span class="badge post">POST</span> /api/books
+        <div>Crear libro (protegido con JWT). Usar Postman o fetch.</div>
+      </div>
+      <div class="card">
+        <span class="badge put">PUT</span> /api/books/:id
+        <div>Actualizar libro (protegido con JWT). Usar Postman o fetch.</div>
+      </div>
+      <div class="card">
+        <span class="badge delete">DELETE</span> /api/books/:id
+        <div>Eliminar libro (protegido con JWT). Usar Postman o fetch.</div>
+      </div>
+      <div class="card">
+        <span class="badge get">GET</span> 
+        <a href="http://localhost:3000/api/authors" target="_blank">/api/authors</a>
+        <div>Listar autores (filtros: <code>name</code>, <code>birthYear</code>).</div>
+      </div>
+      <div class="card">
+        <span class="badge get">GET</span> 
+        <a href="http://localhost:3000/api/authors/ID_AQUI" target="_blank">/api/authors/:id</a>
+        <div>Obtener un autor por ID.</div>
+      </div>
+      <div class="card">
+        <span class="badge post">POST</span> /api/auth/register
+        <div>Registrar usuario (devuelve JWT). Usar Postman o fetch.</div>
+      </div>
+      <div class="card">
+        <span class="badge post">POST</span> /api/auth/login
+        <div>Login (devuelve JWT). Usar Postman o fetch.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2>Autenticación</h2>
+    <p>Agregar el token en el encabezado:</p>
+    <pre>Authorization: Bearer &lt;TOKEN_JWT&gt;</pre>
+    <h3>Ejemplo curl</h3>
+    <pre>curl -X POST http://localhost:3000/api/auth/login \
+  -H "Content-Type: application/json" \
+  -d '{"email":"demo@demo.com","password":"demo123"}'</pre>
+  </section>
+
+  <footer>
+    <div class="kv">
+      <div><strong>Nombre:</strong> Martina Vergello</div>
+      <div><strong>Materia:</strong> Aplicaciones Híbridas</div>
+      <div><strong>Docente:</strong> Jonathan Emanuel Cruz</div>
+      <div><strong>Comisión:</strong> DWM4AP</div>
+    </div>
+  </footer>
+</div>
+</body>
+</html>
